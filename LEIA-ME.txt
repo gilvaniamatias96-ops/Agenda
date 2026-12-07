@@ -1,0 +1,16 @@
+AGENDA DE ATENDIMENTOS - COMO COLOCAR NO CELULAR
+
+O que e isto: um app que funciona sem internet. Os dados ficam so no seu aparelho.
+
+Passo a passo (uma unica vez):
+1. Coloque estes arquivos em um endereco https gratuito. Opcoes comuns:
+   Netlify Drop, Cloudflare Pages ou GitHub Pages.
+   Basta enviar o conteudo desta pasta (index.html, sw.js, manifest.webmanifest e as imagens).
+2. No celular, com internet, abra o endereco que o servico gerar.
+3. Android (Chrome): menu do navegador > Instalar app.
+   iPhone (Safari): botao Compartilhar > Adicionar a Tela de Inicio.
+4. Abra o app uma vez com internet e deixe carregar. Depois disso ele abre pelo icone e funciona sem internet.
+
+Importante:
+- Os dados ficam no aparelho em que voce usa. Em Ajustes > Copia de seguranca, exporte uma copia de vez em quando.
+- Se limpar os dados do navegador ou desinstalar o app, os atendimentos podem ser apagados. Use a copia para restaurar.
